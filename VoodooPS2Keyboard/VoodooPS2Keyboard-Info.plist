@@ -275,6 +275,8 @@
 					<key>Custom ADB Map</key>
 					<array>
 						<string>;Items must be strings in the form of scanfrom=adbto (in hex)</string>
+						<string>;Dell Latitude 7410 ABNT2 ISO: Insert (e052) -> Apple Fn (0x3f), keeps Alt Gr intact</string>
+						<string>e052=3f</string>
 					</array>
 					<key>Custom PS2 Map</key>
 					<array>
@@ -287,9 +289,9 @@
 					<key>LogScanCodes</key>
 					<integer>0</integer>
 					<key>Make Application key into Apple Fn key</key>
-					<false/>
-					<key>Make Application key into right windows</key>
 					<true/>
+					<key>Make Application key into right windows</key>
+					<false/>
 					<key>Make right modifier keys into Hangul and Hanja</key>
 					<false/>
 					<key>SleepPressTime</key>
@@ -299,7 +301,7 @@
 					<key>Swap command and option</key>
 					<false/>
 					<key>Use ISO layout keyboard</key>
-					<false/>
+					<true/>
 					<key>alt_handler_id</key>
 					<integer>3</integer>
 				</dict>
