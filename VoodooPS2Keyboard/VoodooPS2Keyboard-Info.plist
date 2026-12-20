@@ -36,6 +36,12 @@
 				<dict>
 					<key>Default</key>
 					<dict>
+						<key>Use ISO layout keyboard</key>
+						<true/>
+						<key>Make Application key into right windows</key>
+						<false/>
+						<key>Make Application key into Apple Fn key</key>
+						<true/>
 						<key>Breakless PS2</key>
 						<array>
 							<string>e005</string>
@@ -43,8 +49,8 @@
 						</array>
 						<key>Custom ADB Map</key>
 						<array>
-							<string>;Map Right Ctrl to Apple Fn (0x3f) for Fn+E Emoji, Fn+Backspace Delete, Fn+Arrows Home/End/PgUp/PgDn</string>
-							<string>e01d=3f</string>
+							<string>;Map Insert (e052) to Apple Fn (0x3f) on ABNT2 Dell Latitude 7410 (keeps Alt Gr intact for ABNT2 symbols)</string>
+							<string>e052=3f</string>
 						</array>
 					</dict>
 					<key>Dell-Keys</key>
